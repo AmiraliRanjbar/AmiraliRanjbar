@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @AmiraliRanjbar
-- 👀 Im Software Engineering Student and Front-End Developer
-- 🌱 Im JavaScript , TypeScript, React js, Next js Developer
+- 👀 Im Software Engineering Student
+- 🌱 Im PHP & Laravel Developer
 - IR-Mazandaran-Babol
 - 
 - 

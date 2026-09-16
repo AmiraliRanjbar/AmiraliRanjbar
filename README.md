@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @AmiraliRanjbar
 - 👀 Im Software Engineering Student
-- 🌱 Im PHP & Laravel Developer
+- 🌱 Im Backend Developer | PHP-Laravel | C# , .NET CORE
 - IR-Mazandaran-Babol
 - 
 - 

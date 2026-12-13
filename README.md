@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @AmiraliRanjbar
 - 👀 Im Software Engineering Student
-- 🌱 Im Backend Developer | PHP-Laravel | C# , .NET CORE
+- Software Engineer | TypeScript, Nextjs | PHP, Laravel
 - IR-Mazandaran-Babol
 - 
 - 
